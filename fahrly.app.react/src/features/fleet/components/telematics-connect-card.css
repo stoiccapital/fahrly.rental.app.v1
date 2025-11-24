@@ -1,0 +1,91 @@
+.telematics-connect-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-stroke);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.telematics-connect-card__header {
+  margin-bottom: var(--space-lg);
+}
+
+.telematics-connect-card__title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0 0 var(--space-sm) 0;
+}
+
+.telematics-connect-card__subtitle {
+  font-size: 14px;
+  color: var(--color-muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.telematics-connect-card__benefits {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+  padding: var(--space-md);
+  background: #f9fafb;
+  border-radius: var(--radius-lg);
+}
+
+.telematics-connect-card__benefit {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 14px;
+  color: var(--color-text);
+}
+
+.telematics-connect-card__benefit-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  background: var(--color-active);
+  color: white;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.telematics-connect-card__provider {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--color-stroke);
+}
+
+.telematics-connect-card__provider-info {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.telematics-connect-card__provider-label {
+  font-size: 14px;
+  color: var(--color-muted);
+}
+
+.telematics-connect-card__provider-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+@media (max-width: 768px) {
+  .telematics-connect-card__provider {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+  }
+}
+

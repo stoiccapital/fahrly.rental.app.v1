@@ -1,0 +1,35 @@
+.employee-row-actions {
+  display: flex;
+  gap: var(--space-sm);
+  align-items: center;
+}
+
+.employee-row-actions__button {
+  background: none;
+  border: none;
+  padding: var(--space-xs) var(--space-sm);
+  cursor: pointer;
+  color: var(--color-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-lg);
+  transition: all 0.2s ease;
+}
+
+.employee-row-actions__button:hover {
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.employee-row-actions__button--danger:hover {
+  color: #dc2626;
+  background: #fef2f2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .employee-row-actions__button {
+    transition: none;
+  }
+}
+

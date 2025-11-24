@@ -1,0 +1,9 @@
+.candidate-history {
+  padding: var(--space-xl);
+}
+
+.candidate-history__placeholder {
+  color: var(--color-muted);
+  text-align: center;
+}
+

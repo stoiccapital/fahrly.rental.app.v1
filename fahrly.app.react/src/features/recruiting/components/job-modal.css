@@ -1,0 +1,59 @@
+.job-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.job-modal-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.job-modal-form__label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.job-modal-form__required {
+  color: #dc2626;
+}
+
+.job-modal-form__input {
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-stroke);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 14px;
+  font-family: inherit;
+  transition: border-color 0.2s ease;
+}
+
+.job-modal-form__input:focus {
+  outline: none;
+  border-color: var(--color-active);
+}
+
+.job-modal-form__input--error {
+  border-color: #dc2626;
+}
+
+.job-modal-form__input--textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.job-modal-form__error {
+  font-size: 12px;
+  color: #dc2626;
+}
+
+.job-modal-form__actions {
+  display: flex;
+  gap: var(--space-sm);
+  justify-content: flex-end;
+  margin-top: var(--space-md);
+}
+

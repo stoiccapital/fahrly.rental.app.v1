@@ -1,0 +1,66 @@
+.maintenance-overview-tab {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.maintenance-overview-tab__section {
+  background: var(--color-surface);
+  border: 1px solid var(--color-stroke);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+}
+
+.maintenance-overview-tab__section-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0 0 var(--space-lg) 0;
+}
+
+.maintenance-overview-tab__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-md);
+}
+
+.maintenance-overview-tab__stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.maintenance-overview-tab__item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.maintenance-overview-tab__item--notes {
+  margin-top: var(--space-sm);
+}
+
+.maintenance-overview-tab__label {
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-muted);
+}
+
+.maintenance-overview-tab__value {
+  font-size: 14px;
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+.maintenance-overview-tab__item--notes .maintenance-overview-tab__value {
+  white-space: pre-wrap;
+}
+
+@media (max-width: 768px) {
+  .maintenance-overview-tab__grid {
+    grid-template-columns: 1fr;
+  }
+}
+

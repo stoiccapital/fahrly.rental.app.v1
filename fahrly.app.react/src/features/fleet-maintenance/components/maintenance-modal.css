@@ -1,0 +1,51 @@
+.maintenance-modal__form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.maintenance-modal__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.maintenance-modal__label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.maintenance-modal__required {
+  color: #dc2626;
+}
+
+.maintenance-modal__input {
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-stroke);
+  border-radius: var(--radius-lg);
+  font-size: 14px;
+  color: var(--color-text);
+  background: var(--color-surface);
+  font-family: inherit;
+}
+
+.maintenance-modal__input:focus {
+  outline: none;
+  border-color: var(--color-active);
+}
+
+.maintenance-modal__input--textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.maintenance-modal__actions {
+  display: flex;
+  gap: var(--space-md);
+  justify-content: flex-end;
+  margin-top: var(--space-md);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--color-stroke);
+}
+

@@ -1,0 +1,122 @@
+.job-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-stroke);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.job-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.job-card__header {
+  margin-bottom: var(--space-md);
+}
+
+.job-card__title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xs);
+}
+
+.job-card__title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.job-card__location {
+  font-size: 14px;
+  color: var(--color-muted);
+  margin: var(--space-xs) 0 0 0;
+}
+
+.job-card__salary {
+  font-size: 13px;
+  color: var(--color-muted);
+  margin: var(--space-xs) 0 0 0;
+}
+
+.job-card__stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  background: var(--color-bg);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--space-md);
+}
+
+.job-card__stat {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.job-card__stat-label {
+  font-size: 11px;
+  color: var(--color-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.job-card__stat-value {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.job-card__actions {
+  display: flex;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.job-card__action {
+  flex: 1;
+  min-width: 100px;
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-stroke);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.job-card__action:hover {
+  background: var(--color-stroke);
+}
+
+.job-card__action--primary {
+  background: var(--color-active);
+  color: white;
+  border-color: var(--color-active);
+}
+
+.job-card__action--primary:hover {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+.job-card__action--delete {
+  color: #dc2626;
+  border-color: #dc2626;
+}
+
+.job-card__action--delete:hover {
+  background: #dc2626;
+  color: white;
+}
+

@@ -1,0 +1,51 @@
+.candidate-overview {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.candidate-overview__section {
+  background: var(--color-surface);
+  border: 1px solid var(--color-stroke);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+}
+
+.candidate-overview__section-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0 0 var(--space-md) 0;
+}
+
+.candidate-overview__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-md);
+}
+
+.candidate-overview__item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.candidate-overview__label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.candidate-overview__value {
+  font-size: 14px;
+  color: var(--color-text);
+}
+
+@media (max-width: 768px) {
+  .candidate-overview__grid {
+    grid-template-columns: 1fr;
+  }
+}
+

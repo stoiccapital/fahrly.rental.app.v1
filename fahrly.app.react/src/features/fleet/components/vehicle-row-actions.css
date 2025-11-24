@@ -1,0 +1,10 @@
+.vehicle-row-actions {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.vehicle-row-actions__btn {
+  font-size: 12px;
+  padding: var(--space-xs) var(--space-sm);
+}
+

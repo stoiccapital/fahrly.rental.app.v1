@@ -1,0 +1,111 @@
+.maintenance-detail {
+  width: 100%;
+}
+
+.maintenance-detail__back {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  color: var(--color-muted);
+  padding: var(--space-sm) 0;
+  margin-bottom: var(--space-md);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.maintenance-detail__back:hover {
+  color: var(--color-text);
+}
+
+.maintenance-detail__error {
+  text-align: center;
+  padding: var(--space-xl);
+}
+
+.maintenance-detail__alert {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  background: #fef3c7;
+  border: 1px solid #fbbf24;
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--space-lg);
+  color: #92400e;
+}
+
+.maintenance-detail__alert-icon {
+  font-size: 18px;
+}
+
+.maintenance-detail__alert-text {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.maintenance-detail__header {
+  background: var(--color-surface);
+  border: 1px solid var(--color-stroke);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.maintenance-detail__header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.maintenance-detail__title {
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.maintenance-detail__badges {
+  display: flex;
+  gap: var(--space-sm);
+  align-items: center;
+}
+
+.maintenance-detail__header-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-md);
+}
+
+.maintenance-detail__info-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.maintenance-detail__info-label {
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-muted);
+}
+
+.maintenance-detail__info-value {
+  font-size: 14px;
+  color: var(--color-text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .maintenance-detail__back {
+    transition: none;
+  }
+}
+
