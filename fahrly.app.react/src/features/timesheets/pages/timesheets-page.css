@@ -1,0 +1,100 @@
+.timesheets-page {
+  width: 100%;
+}
+
+.timesheets-page__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-xl);
+}
+
+.timesheets-page__title {
+  font-size: 48px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.timesheets-page__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+  align-items: flex-end;
+}
+
+.timesheets-page__filter-group {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.timesheets-page__filter-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+.timesheets-page__filter-select,
+.timesheets-page__filter-input {
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-stroke);
+  border-radius: var(--radius-lg);
+  font-size: 14px;
+  color: var(--color-text);
+  background: var(--color-surface);
+  font-family: inherit;
+}
+
+.timesheets-page__filter-select:focus,
+.timesheets-page__filter-input:focus {
+  outline: none;
+  border-color: var(--color-active);
+}
+
+.timesheets-page__search-input {
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-stroke);
+  border-radius: var(--radius-lg);
+  font-size: 14px;
+  color: var(--color-text);
+  background: var(--color-surface);
+  font-family: inherit;
+  min-width: 300px;
+}
+
+.timesheets-page__search-input:focus {
+  outline: none;
+  border-color: var(--color-active);
+}
+
+@media (max-width: 768px) {
+  .timesheets-page__header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+  }
+
+  .timesheets-page__title {
+    font-size: 36px;
+  }
+
+  .timesheets-page__filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .timesheets-page__filter-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .timesheets-page__search-input {
+    min-width: 100%;
+  }
+}
+
