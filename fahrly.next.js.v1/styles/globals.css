@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .input {
+    @apply w-full rounded-xl border px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-neutral-200;
+  }
+}
+
+/* Fahrly global defaults */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: #fafafa;
+}
+
+/* Hide Next.js development indicator and any bottom-left indicators */
+#__next-build-watcher,
+[data-nextjs-toast],
+.nextjs-toast-root,
+[class*="nextjs"],
+[id*="nextjs"],
+[data-nextjs] {
+  display: none !important;
+}
+
+/* Hide any fixed positioned elements at bottom left that might show "N" */
+body > div[style*="position: fixed"][style*="bottom"],
+body > div[style*="position:fixed"][style*="bottom"] {
+  display: none !important;
+}
+
