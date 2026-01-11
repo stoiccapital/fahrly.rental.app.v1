@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Semantic Tokens (authoritative) */
+:root {
+  /* Surface tokens */
+  --surface-default: #ffffff;
+  --surface-alt: #f9fafb;
+
+  /* Text tokens */
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+
+  /* Border tokens */
+  --border-default: #e5e7eb;
+
+  /* Focus tokens */
+  --focus-ring: #3b82f6;
+
+  /* Spacing tokens */
+  --container-px: 2rem;
+  --section-y-lg: 3rem;
+  --block-y-md: 1.5rem;
+  --block-y-sm: 0.75rem;
+  --gutter-md: 1.5rem;
+  --gutter-sm: 0.5rem;
+
+  /* Radius tokens */
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+
+  /* Shell tokens */
+  --navbar-h: 4rem;
+  --sidebar-w: 16rem;
+  --sidebar-w-collapsed: 4rem;
+}
+
+.dark {
+  /* Surface tokens */
+  --surface-default: #111827;
+  --surface-alt: #1f2937;
+
+  /* Text tokens */
+  --text-primary: #f9fafb;
+  --text-secondary: #9ca3af;
+
+  /* Border tokens */
+  --border-default: #374151;
+
+  /* Focus tokens */
+  --focus-ring: #60a5fa;
+
+  /* Spacing tokens (same as light mode) */
+  --container-px: 2rem;
+  --section-y-lg: 3rem;
+  --block-y-md: 1.5rem;
+  --block-y-sm: 0.75rem;
+  --gutter-md: 1.5rem;
+  --gutter-sm: 0.5rem;
+
+  /* Radius tokens (same as light mode) */
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+
+  /* Shell tokens (same as light mode) */
+  --navbar-h: 4rem;
+  --sidebar-w: 16rem;
+  --sidebar-w-collapsed: 4rem;
+}

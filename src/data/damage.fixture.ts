@@ -1,0 +1,165 @@
+import type { DamageReportRow } from "@/contracts/damage";
+import { VEHICLES_FIXTURE } from "./vehicles.fixture";
+import { RENTALS_FIXTURE } from "./rentals.fixture";
+
+export const DAMAGE_FIXTURE: DamageReportRow[] = [
+  {
+    id: "d1" as DamageReportRow["id"],
+    type: "HANDOVER",
+    vehicleId: VEHICLES_FIXTURE[1].id,
+    rentalId: RENTALS_FIXTURE[1].id,
+    checklist: [
+      {
+        zone: "FRONT_BUMPER",
+        description: "Minor scratch on left side",
+        severity: "MINOR",
+        notes: "Pre-existing damage",
+      },
+      {
+        zone: "REAR_RIGHT",
+        description: "Small dent",
+        severity: "MINOR",
+      },
+    ],
+    notes: "Vehicle in good condition overall",
+    attachments: ["attachment-1.jpg", "attachment-2.jpg"],
+    reportedBy: "staff-001",
+    reportedAt: "2024-01-10T09:00:00Z",
+    createdAt: "2024-01-10T09:00:00Z",
+    updatedAt: "2024-01-10T09:00:00Z",
+  },
+  {
+    id: "d2" as DamageReportRow["id"],
+    type: "RETURN",
+    vehicleId: VEHICLES_FIXTURE[1].id,
+    rentalId: RENTALS_FIXTURE[1].id,
+    checklist: [
+      {
+        zone: "FRONT_BUMPER",
+        description: "Minor scratch on left side",
+        severity: "MINOR",
+        notes: "Same as handover",
+      },
+      {
+        zone: "REAR_RIGHT",
+        description: "Small dent",
+        severity: "MINOR",
+        notes: "Same as handover",
+      },
+      {
+        zone: "FRONT_LEFT",
+        description: "New scratch on door",
+        severity: "MINOR",
+        notes: "New damage detected",
+      },
+    ],
+    notes: "One new scratch found on return",
+    attachments: ["attachment-3.jpg", "attachment-4.jpg"],
+    reportedBy: "staff-002",
+    reportedAt: "2024-01-20T17:00:00Z",
+    previousReportId: "d1" as DamageReportRow["id"],
+    damageDelta: {
+      new: [
+        {
+          zone: "FRONT_LEFT",
+          description: "New scratch on door",
+          severity: "MINOR",
+          notes: "New damage detected",
+        },
+      ],
+      resolved: [],
+    },
+    createdAt: "2024-01-20T17:00:00Z",
+    updatedAt: "2024-01-20T17:00:00Z",
+  },
+  {
+    id: "d3" as DamageReportRow["id"],
+    type: "HANDOVER",
+    vehicleId: VEHICLES_FIXTURE[5].id,
+    rentalId: null,
+    checklist: [
+      {
+        zone: "FRONT_BUMPER",
+        description: "Major impact damage",
+        severity: "MAJOR",
+        notes: "Requires repair before rental",
+      },
+      {
+        zone: "WINDSHIELD",
+        description: "Crack in windshield",
+        severity: "MAJOR",
+        notes: "Safety issue",
+      },
+      {
+        zone: "REAR_BUMPER",
+        description: "Scratches and dents",
+        severity: "MODERATE",
+      },
+    ],
+    notes: "Vehicle requires extensive repairs",
+    attachments: ["attachment-5.jpg", "attachment-6.jpg", "attachment-7.jpg"],
+    reportedBy: "staff-003",
+    reportedAt: "2024-01-07T15:00:00Z",
+    createdAt: "2024-01-07T15:00:00Z",
+    updatedAt: "2024-01-07T15:00:00Z",
+  },
+  {
+    id: "d4" as DamageReportRow["id"],
+    type: "HANDOVER",
+    vehicleId: VEHICLES_FIXTURE[3].id,
+    rentalId: RENTALS_FIXTURE[2].id,
+    checklist: [
+      {
+        zone: "INTERIOR",
+        description: "Stain on rear seat",
+        severity: "MINOR",
+        notes: "Cleaning required",
+      },
+    ],
+    notes: "Vehicle clean, minor interior stain",
+    attachments: ["attachment-8.jpg"],
+    reportedBy: "staff-004",
+    reportedAt: "2024-01-08T08:00:00Z",
+    createdAt: "2024-01-08T08:00:00Z",
+    updatedAt: "2024-01-08T08:00:00Z",
+  },
+  {
+    id: "d5" as DamageReportRow["id"],
+    type: "RETURN",
+    vehicleId: VEHICLES_FIXTURE[3].id,
+    rentalId: RENTALS_FIXTURE[2].id,
+    checklist: [
+      {
+        zone: "INTERIOR",
+        description: "Stain on rear seat",
+        severity: "MINOR",
+        notes: "Same as handover",
+      },
+    ],
+    notes: "No new damage, vehicle returned in same condition",
+    attachments: ["attachment-9.jpg"],
+    reportedBy: "staff-005",
+    reportedAt: "2024-01-15T18:00:00Z",
+    previousReportId: "d4" as DamageReportRow["id"],
+    damageDelta: {
+      new: [],
+      resolved: [],
+    },
+    createdAt: "2024-01-15T18:00:00Z",
+    updatedAt: "2024-01-15T18:00:00Z",
+  },
+  {
+    id: "d6" as DamageReportRow["id"],
+    type: "HANDOVER",
+    vehicleId: VEHICLES_FIXTURE[4].id,
+    rentalId: RENTALS_FIXTURE[3].id,
+    checklist: [],
+    notes: "Vehicle in perfect condition",
+    attachments: [],
+    reportedBy: "staff-006",
+    reportedAt: "2024-01-12T10:00:00Z",
+    createdAt: "2024-01-12T10:00:00Z",
+    updatedAt: "2024-01-12T10:00:00Z",
+  },
+];
+
